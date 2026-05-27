@@ -403,11 +403,12 @@
   .hero__copy-bottom { grid-area: bottom; align-self: start; }
   .hero__grid .hero__media { grid-area: media; align-self: center; }
   .hero__title {
-    font-size: clamp(44px, 6.4vw, 92px);
+    font-size: clamp(36px, 5vw, 72px);
+    line-height: 0.92;
   }
   .hero__title em { display: inline; }
   .hero__lede {
-    margin-top: 32px;
+    margin-top: 20px;
     font-size: 19px;
     max-width: 48ch;
   }
@@ -1180,8 +1181,8 @@
     .hero .eyebrow::before { width: 18px; }
     .hero__trust { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 12px; gap: 10px 12px; }
     .hero__trust .stars { font-size: 13px; letter-spacing: 0.08em; }
-    .hero__title { font-size: clamp(26px, 6.4vw, 36px); line-height: 1.04; letter-spacing: -0.025em; }
-    .hero__lede { margin-top: 14px; font-size: 14px; line-height: 1.5; max-width: 38ch; }
+    .hero__title { font-size: clamp(22px, 5.2vw, 30px); line-height: 0.98; letter-spacing: -0.025em; }
+    .hero__lede { margin-top: 10px; font-size: 14px; line-height: 1.5; max-width: 38ch; }
     .hero__copy-top::after { margin-top: 18px; }
     .hero__actions { margin-top: 0; gap: 10px; }
     .hero__actions .btn { padding: 14px 22px; font-size: 11px; letter-spacing: 0.2em; gap: 8px; width: 100%; justify-content: center; box-shadow: 0 14px 36px -16px rgba(44, 48, 42, 0.45); }
@@ -1293,7 +1294,7 @@
   @media (max-width: 420px) {
     .wrap { padding: 0 18px; }
     .narrow { padding: 0 18px; }
-    .hero__title { font-size: 28px; }
+    .hero__title { font-size: 24px; }
     .hero__actions { gap: 8px; }
     .hero__actions .btn { padding: 12px 16px; font-size: 10.5px; }
     .nav__inner { padding: 12px 18px; }
