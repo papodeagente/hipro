@@ -1,0 +1,18 @@
+<!doctype html><html><body>
+<video id="v" src="assets/video-04.mp4" muted playsinline crossorigin="anonymous"></video>
+<canvas id="c"></canvas>
+<div id="out"></div>
+<script>
+const v = document.getElementById('v');
+const c = document.getElementById('c');
+const out = document.getElementById('out');
+v.addEventListener('loadedmetadata', async () => {
+  v.currentTime = v.duration * 0.5;
+  await new Promise(r => v.addEventListener('seeked', r, {once: true}));
+  c.width = v.videoWidth;
+  c.height = v.videoHeight;
+  c.getContext('2d').drawImage(v, 0, 0);
+  out.textContent = 'OK ' + c.width + 'x' + c.height + ' dur=' + v.duration.toFixed(2);
+  window.__frameDataURL = c.toDataURL('image/png');
+});
+v.addEventListener('error', e => out.textContent = 'ERR ' + v.error?.message);
